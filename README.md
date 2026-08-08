@@ -1,4 +1,4 @@
-# سلام! من کسری شکیب 👋
+# سلام! من کسری شکیب هستم 👋
 > Front-End Developer / React Specialist
 
 Hello — I'm Kasra, a Junior Front-End Developer specialized in React and modern front-end tooling. I build responsive, accessible, and RTL/LTR-friendly user interfaces with a focus on clean code and great UX.
